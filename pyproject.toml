@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stmrtpy"
+version = "1.0.0"
+description = "Professional stock plotting library with candlestick, volume, MA and RSI"
+authors = [
+  { name="Ayaan", email="zerogravitygamingx211@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "matplotlib",
+  "pandas",
+  "numpy"
+]
